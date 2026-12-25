@@ -383,6 +383,10 @@ Static method that returns available languages.
 
 Contributions are welcome! Please feel free to submit issues or pull requests.
 
+## Author
+
+Built by [Vraj Vyas](https://vrajvyasportfolio.vercel.app), full stack software developer. See more projects on the [portfolio](https://vrajvyasportfolio.vercel.app) or connect on [LinkedIn](https://www.linkedin.com/in/vraj-vyas-983249297).
+
 ## 📄 License
 
 ISC
